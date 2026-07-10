@@ -1,0 +1,32 @@
+.button-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.button-container button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:12px 20px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.button-container button:hover{
+    transform:translateY(-3px);
+    background:#1d4ed8;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.reset-btn{
+    background:#ef4444 !important;
+}
+
+.reset-btn:hover{
+    background:#dc2626 !important;
+}

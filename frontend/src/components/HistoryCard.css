@@ -1,0 +1,19 @@
+.timeline{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.timeline-item{
+    display:flex;
+    align-items:center;
+    background:#f9fafb;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+.timeline-icon{
+    font-size:24px;
+    margin-right:15px;
+}

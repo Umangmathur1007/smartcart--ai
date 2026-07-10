@@ -1,0 +1,18 @@
+.progress-container{
+    width:100%;
+    background:#e5e7eb;
+    border-radius:30px;
+    overflow:hidden;
+    height:35px;
+}
+
+.progress-bar{
+    height:100%;
+    background:linear-gradient(90deg,#10b981,#2563eb);
+    color:white;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:width .8s ease;
+}
