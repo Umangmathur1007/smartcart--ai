@@ -10,7 +10,7 @@ An AI-powered Smart Shopping Assistant built using **React**, **Spring Boot**, a
 https://smartcart-ai-12ig.vercel.app/
 
 ### ⚙️ Backend API
-https://smartcart-ai-production-973a.up.railway.app/api
+smartcart-ai-production-973a.up.railway.app
 
 ---
 
