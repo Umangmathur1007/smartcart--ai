@@ -1,0 +1,57 @@
+### Reset Session
+POST http://localhost:8080/api/reset
+
+###
+
+### View Product
+POST http://localhost:8080/api/event
+Content-Type: application/json
+
+{
+  "eventType": "VIEW_PRODUCT"
+}
+
+###
+
+### Compare Product
+POST http://localhost:8080/api/event
+Content-Type: application/json
+
+{
+  "eventType": "COMPARE_PRODUCT"
+}
+
+###
+
+### Add To Cart
+POST http://localhost:8080/api/event
+Content-Type: application/json
+
+{
+  "eventType": "ADD_TO_CART"
+}
+
+###
+
+### Use Coupon
+POST http://localhost:8080/api/event
+Content-Type: application/json
+
+{
+  "eventType": "USE_COUPON"
+}
+
+###
+
+### Purchase
+POST http://localhost:8080/api/event
+Content-Type: application/json
+
+{
+  "eventType": "PURCHASE"
+}
+
+###
+
+### Get Current Classification
+GET http://localhost:8080/api/classification
